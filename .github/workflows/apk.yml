@@ -1,4 +1,4 @@
-name: Gerar APK guitaRei
+name: Gerar APK GuitaRei
 on:
   push:
   workflow_dispatch:
